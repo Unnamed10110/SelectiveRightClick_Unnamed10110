@@ -1,4 +1,6 @@
 // Content script para manejar el clic derecho y Ctrl+Click en las páginas web
+// Developer: Unnamed10110
+// Contact: trojan.v6@gmail.com | sergiobritos10110@gmail.com
 (function() {
     'use strict';
     

@@ -1,4 +1,6 @@
 // JavaScript para el popup de la extensión
+// Developer: Unnamed10110
+// Contact: trojan.v6@gmail.com | sergiobritos10110@gmail.com
 document.addEventListener('DOMContentLoaded', async function() {
     const currentUrlElement = document.getElementById('currentUrl');
     const statusIndicator = document.getElementById('statusIndicator');

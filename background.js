@@ -1,4 +1,6 @@
 // Background script para manejar el estado global de la extensión
+// Developer: Unnamed10110
+// Contact: trojan.v6@gmail.com | sergiobritos10110@gmail.com
 chrome.runtime.onInstalled.addListener(() => {
     console.log('Selective Right Click extension installed');
 });

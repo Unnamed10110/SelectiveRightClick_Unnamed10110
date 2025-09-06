@@ -95,3 +95,15 @@ If you can't generate the icons, you can use any PNG images of 16x16, 32x32, 48x
 ## Customization
 
 You can customize the styles by editing `popup.css` or modify the behavior in the corresponding JavaScript files.
+
+## Developer
+
+**Developer:** Unnamed10110
+
+**Contact:**
+- 📧 trojan.v6@gmail.com
+- 📧 sergiobritos10110@gmail.com
+
+## License
+
+This extension is developed by Unnamed10110. For support, feature requests, or bug reports, please contact the developer using the email addresses above.

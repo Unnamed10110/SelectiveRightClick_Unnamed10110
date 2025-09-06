@@ -3,6 +3,8 @@
   "name": "Selective Right Click",
   "version": "1.0",
   "description": "Restores right-click and enables Ctrl+Click to open in new tab on pages that have disabled them",
+  "author": "Unnamed10110",
+  "homepage_url": "mailto:trojan.v6@gmail.com",
   "permissions": [
     "activeTab",
     "storage",
