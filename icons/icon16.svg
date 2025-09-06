@@ -1,0 +1,18 @@
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Fondo circular -->
+  <circle cx="8" cy="8" r="4" fill="url(#gradient)" stroke="#fff" stroke-width="2"/>
+  
+  <!-- Cursor/puntero -->
+  <path d="M4 4 L4 11.2 L5.6 9.6 L7.2 11.2 L8.8 9.6 L5.6 6.4 L8.8 4.8 Z" fill="white" stroke="#333" stroke-width="1"/>
+  
+  <!-- Indicador de clic derecho -->
+  <circle cx="11.2" cy="4.8" r="1.28" fill="#28a745" stroke="white" stroke-width="1"/>
+  <text x="11.2" y="5.12" text-anchor="middle" fill="white" font-size="0.96" font-weight="bold">R</text>
+</svg>

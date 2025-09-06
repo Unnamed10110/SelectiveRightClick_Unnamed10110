@@ -1,0 +1,86 @@
+# Archivos del sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Archivos de Windows
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# Archivos de Node.js (si se usan herramientas de build)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Archivos de desarrollo
+*.dev
+*.development
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Archivos de IDE y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# Archivos de backup y temporales
+*.bak
+*.backup
+*.orig
+*.rej
+*~
+
+# Archivos de extensión empaquetada
+*.crx
+*.xpi
+*.zip
+dist/
+build/
+
+# Archivos de certificados y claves privadas
+*.pem
+*.key
+*.crt
+*.p12
+
+# Archivos de configuración específicos del desarrollador
+config.local.js
+config.dev.js
+
+# Archivos de pruebas y cobertura
+coverage/
+.nyc_output/
+test-results/
+*.test.js
+*.spec.js
+
+# Archivos de documentación generados automáticamente
+docs/generated/
+api-docs/
+
+# Archivos de herramientas de desarrollo
+.cache/
+.parcel-cache/
+.webpack/
+
+# Archivos específicos de este proyecto
+# (descomenta si necesitas ignorar algo específico)
+# icons/temp/
+# scripts/build/

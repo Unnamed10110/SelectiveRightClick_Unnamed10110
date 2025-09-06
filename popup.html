@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selective Right Click</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Selective Right Click</h1>
+            <p class="subtitle">Restore right-click and Ctrl+Click</p>
+        </div>
+        
+        <div class="main-content">
+            <div class="current-site">
+                <div class="site-info">
+                    <span class="site-url" id="currentUrl">Loading...</span>
+                    <div class="status-indicator" id="statusIndicator">
+                        <span class="status-text" id="statusText">Disabled</span>
+                    </div>
+                </div>
+                
+                <div class="toggle-section">
+                    <button class="toggle-btn" id="toggleBtn">
+                        <span class="toggle-text" id="toggleText">Enable</span>
+                    </button>
+                </div>
+                
+                <div class="features-info" id="featuresInfo" style="display: none;">
+                    <div class="feature-item">
+                        <span class="feature-icon">🖱️</span>
+                        <span class="feature-text">Right-click enabled</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">⌨️</span>
+                        <span class="feature-text">Ctrl+Click for new tab</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📝</span>
+                        <span class="feature-text">Text selection restored</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <div class="saved-sites">
+                <h3>Saved Sites</h3>
+                <div class="sites-list" id="sitesList">
+                    <p class="no-sites" id="noSites">No saved sites</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
